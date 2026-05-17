@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Concierge — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="toolbar">
+    <button class="btn btn-gold btn-sm" id="btnNewTask">+ Задача</button>
+    <select id="taskFilter" style="width:auto"><option value="">Все</option><option value="open">Открытые</option><option value="done">Выполненные</option></select>
+  </div>
+  <div class="panel" style="padding:0"><table class="data" id="taskTable"><thead><tr><th>Приоритет</th><th>Тип</th><th>Описание</th><th>Номер</th><th>Гость</th><th>Статус</th><th></th></tr></thead><tbody></tbody></table></div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/concierge.js"></script>
+</body>
+</html>

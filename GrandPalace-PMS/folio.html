@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Счета Folio — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="grid-2">
+    <div class="panel">
+      <h3 class="panel-title">Выберите бронирование</h3>
+      <select id="folioBooking"></select>
+      <div id="folioGuestInfo" style="margin-top:12px;font-size:12px;color:var(--muted)"></div>
+    </div>
+    <div class="panel">
+      <h3 class="panel-title">Начисления и оплаты</h3>
+      <div id="folioCharges"></div>
+      <div class="folio-total" id="folioBalance">Баланс: 0 ₽</div>
+      <div class="toolbar" style="margin-top:12px;padding:0;background:transparent;border:none">
+        <select id="chargeType" style="width:auto"><option value="room">Проживание</option><option value="fb">F&B</option><option value="spa">СПА</option><option value="laundry">Прачечная</option><option value="minibar">Минибар</option><option value="parking">Парковка</option><option value="other">Прочее</option></select>
+        <input type="text" id="chargeDesc" placeholder="Описание" style="flex:1">
+        <input type="number" id="chargeAmount" placeholder="Сумма" style="width:90px">
+        <button class="btn btn-gold btn-sm" id="btnAddCharge">+</button>
+      </div>
+      <div class="toolbar" style="padding:0;background:transparent;border:none">
+        <input type="number" id="paymentAmount" placeholder="Оплата" style="width:100px">
+        <select id="paymentMethod" style="width:auto"><option value="card">Карта</option><option value="cash">Наличные</option><option value="wire">Безнал</option><option value="cityledger">City Ledger</option></select>
+        <button class="btn btn-secondary btn-sm" id="btnAddPayment">Оплата</button>
+        <button class="btn btn-secondary btn-sm" id="btnPrintFolio">Печать</button>
+      </div>
+    </div>
+  </div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/folio.js"></script>
+</body>
+</html>

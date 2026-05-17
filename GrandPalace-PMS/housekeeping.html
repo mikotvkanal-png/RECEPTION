@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Housekeeping — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="toolbar">
+    <select id="hkFilter" style="width:auto"><option value="">Все статусы</option><option value="dirty">Грязный</option><option value="clean">Чистый</option><option value="inspected">Проверен</option><option value="pickup">Уборка</option><option value="ooo">OOO</option></select>
+    <button class="btn btn-gold btn-sm" id="btnHkRefresh">Обновить</button>
+  </div>
+  <div class="grid-3" id="hkGrid"></div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/housekeeping.js"></script>
+</body>
+</html>

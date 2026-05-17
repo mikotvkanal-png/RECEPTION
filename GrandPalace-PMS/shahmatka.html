@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Шахматка — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="toolbar">
+    <button class="btn btn-secondary btn-icon" id="btnPrev">‹</button>
+    <button class="btn btn-secondary btn-sm" id="btnToday">Сегодня</button>
+    <button class="btn btn-secondary btn-icon" id="btnNext">›</button>
+    <label>Период</label><input type="date" id="rangeStart" style="width:auto">
+    <label>Дней</label>
+    <select id="daysCount" style="width:auto"><option value="7">7</option><option value="14" selected>14</option><option value="21">21</option><option value="31">31</option></select>
+    <label>Статус</label>
+    <select id="filterStatus" style="width:auto"><option value="">Все</option><option value="status-confirmed">Подтверждено</option><option value="status-pending">Ожидание</option><option value="status-checkedin">Заселён</option><option value="status-checkedout">Выселен</option></select>
+    <input type="search" id="searchGuest" placeholder="Поиск гостя..." style="max-width:160px">
+  </div>
+  <div class="legend" id="legend"></div>
+  <div class="pms-wrap"><div class="pms-scroll"><div class="pms-container" id="pmsContainer"><div id="pmsGrid"></div><div class="bookings-layer" id="bookingsLayer"></div></div></div></div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/tape.js"></script>
+</body>
+</html>

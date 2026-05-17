@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вход — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="login-page">
+<section class="login-card">
+  <header class="login-brand">
+    <h1>Grand Palace Hotel</h1>
+    <p class="stars">★★★★★</p>
+    <p class="login-sub">Вход для администраторов</p>
+  </header>
+  <form id="loginForm" class="login-form">
+    <label class="form-group" for="username">Логин
+      <input type="text" id="username" name="username" autocomplete="username" required autofocus placeholder="admin">
+    </label>
+    <label class="form-group" for="password">Пароль
+      <input type="password" id="password" name="password" autocomplete="current-password" required placeholder="••••••••">
+    </label>
+    <p class="form-error" id="loginError"></p>
+    <button type="submit" class="btn btn-gold login-btn" id="btnLogin">Войти в PMS</button>
+  </form>
+  <p class="login-hint">Демо: admin / GrandPalace2025!</p>
+</section>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script>
+(function () {
+  if (PMS.Auth.getToken()) {
+    PMS.Auth.redirectAfterLogin();
+    return;
+  }
+  const form = document.getElementById('loginForm');
+  const err = document.getElementById('loginError');
+  const btn = document.getElementById('btnLogin');
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    err.classList.remove('visible');
+    err.textContent = '';
+    btn.disabled = true;
+    btn.textContent = 'Вход...';
+    try {
+      await PMS.Auth.login(
+        document.getElementById('username').value.trim(),
+        document.getElementById('password').value
+      );
+      PMS.Auth.redirectAfterLogin();
+    } catch (ex) {
+      err.textContent = ex.message || 'Ошибка входа';
+      err.classList.add('visible');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Войти в PMS';
+    }
+  });
+})();
+</script>
+</body>
+</html>

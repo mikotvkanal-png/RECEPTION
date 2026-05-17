@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Панель — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="stats-row" id="dashStats"></div>
+  <div class="dashboard-grid">
+    <div class="panel"><h3 class="panel-title">Заезды сегодня</h3><div id="dashArrivals"></div></div>
+    <div class="panel"><h3 class="panel-title">VIP в отеле</h3><div id="dashVip"></div></div>
+    <div class="panel" style="grid-column:1/-1"><h3 class="panel-title">Статус номерного фонда</h3><div id="dashRooms"></div></div>
+  </div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/dashboard.js"></script>
+</body>
+</html>

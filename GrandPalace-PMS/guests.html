@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гости CRM — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="toolbar">
+    <input type="search" id="guestSearch" placeholder="Поиск гостя..." style="max-width:220px">
+    <button class="btn btn-gold btn-sm" id="btnNewGuest">+ Новый гость</button>
+  </div>
+  <div class="panel" style="padding:0;overflow:auto">
+    <table class="data" id="guestTable"><thead><tr><th>Гость</th><th>VIP</th><th>Контакты</th><th>Паспорт</th><th>Визитов</th><th>Потрачено</th><th>Предпочтения</th><th></th></tr></thead><tbody></tbody></table>
+  </div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/guests.js"></script>
+</body>
+</html>

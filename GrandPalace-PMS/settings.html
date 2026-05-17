@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Настройки — Grand Palace PMS</title>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<div id="app-header"></div>
+<div id="app-nav"></div>
+<main class="main">
+  <div class="panel">
+    <h3 class="panel-title">Параметры отеля</h3>
+    <div class="form-row">
+      <div class="form-group"><label>Название</label><input id="setHotelName"></div>
+      <div class="form-group"><label>Валюта</label><select id="setCurrency"><option value="RUB">₽ RUB</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option></select></div>
+    </div>
+    <div class="form-row">
+      <div class="form-group"><label>Заезд</label><input type="time" id="setCheckIn" value="15:00"></div>
+      <div class="form-group"><label>Выезд</label><input type="time" id="setCheckOut" value="12:00"></div>
+    </div>
+    <button class="btn btn-gold" id="btnSaveSettings">Сохранить</button>
+  </div>
+  <div class="panel"><h3 class="panel-title">Тарифы по категориям (BAR)</h3><div id="ratesEditor"></div></div>
+  <div class="panel"><h3 class="panel-title">Данные</h3><button class="btn btn-danger btn-sm" id="btnResetData">Сбросить к демо-данным</button></div>
+</main>
+<div id="app-modals"></div>
+<script src="assets/js/api.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/pages/settings.js"></script>
+</body>
+</html>
